@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 220 265" fill="none" stroke="#d8ae4a" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <clipPath id="horizon">
+      <path d="M0 0H220V190Q163 193 114 216Q60 187 0 181Z"/>
+    </clipPath>
+    <g id="grain">
+      <path d="M0 0Q-17-7-12-24Q0-15 0 0ZM0 0Q17-7 12-24Q0-15 0 0Z"/>
+    </g>
+    <g id="stem">
+      <path d="M0 130V-64M0-64Q-10-76 0-92Q10-76 0-64Z"/>
+      <use xlink:href="#grain"/>
+      <use xlink:href="#grain" y="-16"/>
+      <use xlink:href="#grain" y="-32"/>
+      <use xlink:href="#grain" y="-48"/>
+      <path d="M0 95Q-30 63-34 20Q-12 41 0 95ZM0 69Q27 46 30 6Q9 27 0 69Z"/>
+    </g>
+  </defs>
+  <g clip-path="url(#horizon)">
+    <use xlink:href="#stem" transform="translate(48 130) rotate(-25) scale(.84)"/>
+    <use xlink:href="#stem" transform="translate(121 106) rotate(10)"/>
+    <use xlink:href="#stem" transform="translate(170 143) rotate(30) scale(.8)"/>
+  </g>
+  <path d="M-5 181Q110 190 204 265M-5 194Q111 205 173 265M-5 209Q90 219 136 265M-5 225Q55 231 103 265M225 190Q163 193 114 216M225 203Q174 205 134 225M225 218Q182 221 153 233M225 234Q198 235 172 245"/>
+</svg>

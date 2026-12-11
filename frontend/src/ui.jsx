@@ -32,8 +32,11 @@ export function useRequest(path, revision = 0, publicRequest = false) {
 export function Brand() {
   return (
     <Link className="brand" to="/">
-      <span className="brand-mark" aria-hidden="true"><i /><i /><i /><i /></span>
-      <span>Кампус</span>
+      <img className="brand-mark" src="/seifullin.svg" alt="" width="54" height="54" />
+      <span className="brand-text">
+        Кампус
+        <small>КазАТУ им. С. Сейфуллина</small>
+      </span>
     </Link>
   )
 }
