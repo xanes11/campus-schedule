@@ -185,11 +185,16 @@ erDiagram
 
 ## Скриншоты интерфейса
 
-![Недельное расписание студента](screenshots/schedule-desktop.png)
+### Расписание КИ 24-12
 
-| Экран | Скриншот |
-| --- | --- |
-| Недельное расписание студента | [schedule-desktop.png](screenshots/schedule-desktop.png) |
-| Недельное расписание на телефоне | [schedule-mobile.png](screenshots/schedule-mobile.png) |
-| Страница входа | [login.png](screenshots/login.png) |
-| Админ-панель | [admin.png](screenshots/admin.png) |
+[![Расписание КИ 24-12 в оформлении КазАТУ с тёмно-зелёным меню и золотыми акцентами](screenshots/kazatu/schedule.png)](screenshots/kazatu/schedule.png)
+
+[Открыть расписание на телефоне](screenshots/kazatu/mobile.png) · [Посмотреть недельную сетку в полном размере](screenshots/kazatu/schedule.png)
+
+### Студент и администратор
+
+| Вход в «Кампус» | Карточка занятия |
+| :---: | :---: |
+| [![Страница входа с эмблемой КазАТУ](screenshots/kazatu/login.png)](screenshots/kazatu/login.png) | [![Лекция по Java в аудитории 1427](screenshots/kazatu/lesson.png)](screenshots/kazatu/lesson.png) |
+| **Управление группами** | **Редактирование пары** |
+| [![Группы КСиПО в админ-панели](screenshots/kazatu/admin.png)](screenshots/kazatu/admin.png) | [![Изменение времени и аудитории](screenshots/kazatu/edit.png)](screenshots/kazatu/edit.png) |
